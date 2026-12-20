@@ -4,6 +4,14 @@
 
 所有识别与版面推理都在本机 CPU 上完成，不联网、不上传图片或文字，也不依赖任何 WebView / Electron 套壳。
 
+## 下载（v1.0）
+
+- Windows（Win7 SP1 / 10 / 11 x64）：[OfflineOCR-1.0-win7-x64.zip](https://github.com/shuibantong/offline-ocr/releases/download/v1.0/OfflineOCR-1.0-win7-x64.zip)
+  解压后运行 `离线OCR.exe`，请保留 `models\`、`x64\` 目录
+- Android（7.0+）：[OfflineOCR-1.0-debug.apk](https://github.com/shuibantong/offline-ocr/releases/download/v1.0/OfflineOCR-1.0-debug.apk)
+  debug 签名，安装时需允许「未知来源」
+- 全部版本：[Releases](https://github.com/shuibantong/offline-ocr/releases)
+
 ## 功能
 
 - **离线 OCR**：PP-OCRv6（ONNX Runtime，CPU 推理），支持中英文混排
