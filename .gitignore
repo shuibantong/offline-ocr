@@ -1,0 +1,22 @@
+# ---- 构建产物 ----
+src/pc/**/bin/
+src/pc/**/obj/
+src/android/**/build/
+src/android/.gradle/
+src/android/local.properties
+*.user
+*.suo
+.vs/
+.idea/
+
+# ---- 本地交付包 / 导出结果 ----
+dist/
+out/
+
+# ---- 上传的临时附件 ----
+.uploads/
+
+# ---- 杂项 ----
+*.log
+*.tmp
+Thumbs.db

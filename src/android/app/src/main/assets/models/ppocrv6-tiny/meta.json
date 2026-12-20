@@ -1,0 +1,24 @@
+{
+  "name": "PP-OCRv6 tiny (int8)",
+  "derived_from": "PP-OCRv6_small (FP32 ONNX)",
+  "method": {
+    "det": "static QDQ int8 (u8 activations, i8 weights, per-channel)",
+    "rec": "dynamic int8 (QUInt8 weights)"
+  },
+  "det_limit_side": 960,
+  "rec_img_h": 48,
+  "files": {
+    "det": {
+      "bytes": 2822953,
+      "sha256": "cb4f117b39bda484d035bbc987a8d826397bba136e6f277568e0896436f3c983",
+      "src_bytes": 9880512,
+      "ratio": 0.286
+    },
+    "rec": {
+      "bytes": 5633346,
+      "sha256": "178515d6d8b2949df2f60c0d3d8a16f2c83c411ae70a2bcf4558d46ea3c49033",
+      "src_bytes": 21159378,
+      "ratio": 0.266
+    }
+  }
+}
