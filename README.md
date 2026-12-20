@@ -2,7 +2,7 @@
 
 纯本地、完全离线的中文 OCR + 版面理解工具，包含 **Windows 桌面端**（C# / WinForms / .NET Framework 4.8，Win7 SP1 x64 可运行）与 **Android 原生 App**（Kotlin）。
 
-所有识别与版面推理都在本机 CPU 上完成，不联网、不上传图片或文字，也不依赖任何 WebView / Electron 套壳。
+所有识别与版面推理都在本机 CPU 上完成，不联网、不上传图片或文字，也不依赖任何 WebView / Electron 套壳。适用于不想让文档数据传到互联网的人群。
 
 ## 下载（v1.0）
 
