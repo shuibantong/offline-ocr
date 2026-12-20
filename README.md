@@ -90,6 +90,10 @@ gradle assembleDebug
 
 模型与第三方组件的许可遵循其原始项目（Apache-2.0），与本源码的 MIT 许可相互独立。
 
+## 开发说明
+
+本项目的需求梳理、方案设计、编码实现、联调与测试，均借助 AI 编程助手 **TraeCode** 完成；代码、README 与截图由 AI 生成，并逐项在 Windows 与 Android 真机 / 模拟器上实测后定稿。项目以 MIT 协议开源，供学习与二次开发参考。
+
 ## 许可
 
 本源码采用 [MIT](LICENSE) 许可。
