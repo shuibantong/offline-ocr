@@ -12,6 +12,26 @@
   debug 签名，安装时需允许「未知来源」
 - 全部版本：[Releases](https://github.com/shuibantong/offline-ocr/releases)
 
+## 截图
+
+> 截图中的示例文档为虚构内容，不含任何真实单位与个人信息。
+
+**Windows 端**
+
+| 主界面（左侧原文预览 / 右侧结构分析） | 识别历史（查看、复制、导出 Word、删除、清空） |
+| --- | --- |
+| ![Windows 主界面](docs/screenshots/pc-main.png) | ![Windows 识别历史](docs/screenshots/pc-history.png) |
+
+**Android 端**
+
+| 主界面 | 识别结果 |
+| --- | --- |
+| ![Android 主界面](docs/screenshots/android-main.png) | ![Android 识别结果](docs/screenshots/android-result.png) |
+
+| 发送到电脑（状态可见、可选历史/剪贴板） | 识别历史 |
+| --- | --- |
+| ![Android 发送窗口](docs/screenshots/android-send.png) | ![Android 识别历史](docs/screenshots/android-history.png) |
+
 ## 功能
 
 - **离线 OCR**：PP-OCRv6（ONNX Runtime，CPU 推理），支持中英文混排
